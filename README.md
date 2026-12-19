@@ -8,7 +8,7 @@
 
 **如果usb挂载硬盘或EMMC版本，建议使用 fstrim 来增加硬盘寿命，固件支持 fstrim**
 
-
+rcdexxxxe
 **默认使用清华云源**
 
 **重点：WIFI 国家首选 CN 和 US 备选 CA**
